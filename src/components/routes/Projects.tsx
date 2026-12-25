@@ -16,8 +16,8 @@ export default function Projects() {
     title: "Personal Website (this website)",
     description:
       "My personal website that showcases my projects, achievements, and a little bit about myself.",
-    tags: ["React.js", "Route 53", "Cloudfront", "S3"],
-    githubLink: "https://github.com/ycmarcoli/AmpliBot",
+    tags: ["React.js", "Vite", "Tailwind CSS", "Vercel"],
+    githubLink: "https://github.com/ycmarcoli/marcoli.dev",
     slug: "personal-website",
   };
 
