@@ -26,9 +26,9 @@ Whether you're a potential employer, a fellow developer looking to collaborate, 
 ## 💻 Technologies Used
 - React
 - Tailwind CSS
-- Amazon S3 (for static website hosting)
-- Amazon CloudFront (for content delivery)
-- Amazon Route 53 (for DNS management)
+- Vite
+- Vercel (for hosting and content delivery)
+- Namecheap (for domain registration and DNS)
 
 ## 🛠️ Projects
 ### AmpliBot
@@ -47,10 +47,11 @@ npm run dev
 ```
 
 ## 🚀 Deployment
-This website is statically hosted using the following AWS services:
-1. Amazon S3: Stores the static website files
-2. Amazon CloudFront: Serves as a CDN for faster content delivery
-3. Amazon Route 53: Manages the DNS for marcoli.dev
+This website is a static Vite build hosted on Vercel's Hobby plan. With the GitHub repo connected to a Vercel project:
+- Pushing to `main` deploys to production
+- Pushing any other branch creates a preview deployment
+
+To deploy by hand, run `npm run deploy`. `vercel.json` sends all unmatched paths to `index.html` so client-side routes load directly.
 
 ## 🤝 Contributing
 I'm open to any contributions! Please provide some feedbacks and let me know what to improve on!
