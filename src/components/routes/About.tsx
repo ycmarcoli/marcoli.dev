@@ -114,7 +114,7 @@ export default function About() {
         </Link>
         or{" "}
         <Link
-          to="mailto:johndoe@fakeemail.com"
+          to="mailto:ycmarcoli@gmail.com"
           target="_blank"
           className="text-yellow-500 hover:text-yellow-600"
         >
